@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayush Bogati | Frontend Developer &amp; Graphic Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ayush Bogati, a BSc CSIT student from Lalitpur, Nepal who builds modern web interfaces and creates graphic designs."
+    />
+    <meta name="author" content="Ayush Bogati" />
+    <meta name="theme-color" content="#080F20" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ayush Bogati" />
+    <meta property="og:title" content="Ayush Bogati | Frontend Developer &amp; Graphic Designer" />
+    <meta
+      property="og:description"
+      content="Computer Science student, frontend developer and graphic designer. Build. Create. Innovate."
+    />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:image" content="%SITE_URL%/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ayush Bogati | Frontend Developer &amp; Graphic Designer" />
+    <meta
+      name="twitter:description"
+      content="Computer Science student, frontend developer and graphic designer."
+    />
+    <meta name="twitter:image" content="%SITE_URL%/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ayush Bogati",
+        "jobTitle": "Frontend Developer and Graphic Designer",
+        "email": "mailto:ayushbogati42@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lalitpur", "addressCountry": "NP" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Asian College of Higher Studies" },
+        "sameAs": [
+          "https://github.com/ayushbogati",
+          "https://www.linkedin.com/in/ayush-bogati-a04244379/"
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('ab-theme')
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t)
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <noscript>This portfolio needs JavaScript to run. Contact: ayushbogati42@gmail.com</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
