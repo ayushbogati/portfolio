@@ -77,7 +77,7 @@ function Lightbox({ items, index, onClose, onChange }) {
         className="flex max-h-full max-w-5xl flex-col items-center"
         onClick={(e) => e.stopPropagation()}
       >
-        <img src={item.src} alt={item.alt || item.title} className="max-h-[75svh] max-w-full rounded-2xl object-contain shadow-2xl" />
+        <img src={item.src} alt={item.alt || item.title} decoding="async" className="max-h-[75svh] max-w-full rounded-2xl object-contain shadow-2xl" />
         <figcaption className="mt-4 text-center text-white">
           <p className="font-display text-lg font-bold">{item.title}</p>
           <p className="text-sm text-white/70">{labelOf(item.category)}{items.length > 1 && ` (${index + 1} of ${items.length})`}</p>

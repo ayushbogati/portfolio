@@ -1,5 +1,27 @@
+import { useEffect } from 'react'
+
 // Fixed, non-interactive backdrop: drifting blue glows and a faint grid.
+// Pause the expensive blurred-layer drift while the visitor scrolls, then
+// resume it when scrolling stops. The visual treatment remains unchanged.
 export default function Background() {
+  useEffect(() => {
+    let resumeTimer
+    const pauseWhileScrolling = () => {
+      document.documentElement.classList.add('is-scrolling')
+      window.clearTimeout(resumeTimer)
+      resumeTimer = window.setTimeout(() => {
+        document.documentElement.classList.remove('is-scrolling')
+      }, 180)
+    }
+
+    window.addEventListener('scroll', pauseWhileScrolling, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', pauseWhileScrolling)
+      window.clearTimeout(resumeTimer)
+      document.documentElement.classList.remove('is-scrolling')
+    }
+  }, [])
+
   return (
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-bg">
       <div

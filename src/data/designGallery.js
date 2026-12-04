@@ -1,32 +1,32 @@
 // Work Showcase images are imported directly from the original assets folders.
 // Keep the original filenames and folders unchanged. Edit titles in the lists below.
-const tourhubFiles = import.meta.glob('../../assets/Tourhub/*.{png,PNG,jpg,JPG,jpeg,JPEG,webp,WEBP}', {
+const tourhubFiles = import.meta.glob('../../assets/optimized/Tourhub/*.webp', {
   eager: true,
   query: '?url',
   import: 'default',
 })
 
-const graphicFiles = import.meta.glob('../../assets/Graphic Design/*.{png,PNG,jpg,JPG,jpeg,JPEG,webp,WEBP}', {
+const graphicFiles = import.meta.glob('../../assets/optimized/Graphic Design/*.webp', {
   eager: true,
   query: '?url',
   import: 'default',
 })
 
 const tourhubTitles = {
-  'About us.PNG': 'About Us Page',
-  'Contact.PNG': 'Contact Page',
-  'Featured Destination.PNG': 'Featured Destinations',
-  'Gallery.PNG': 'Travel Gallery',
-  'Landing page.PNG': 'TourHub Homepage',
-  'Tours.PNG': 'Tours Page',
-  'Travel Service.PNG': 'Travel Services',
+  'About us.webp': 'About Us Page',
+  'Contact.webp': 'Contact Page',
+  'Featured Destination.webp': 'Featured Destinations',
+  'Gallery.webp': 'Travel Gallery',
+  'Landing page.webp': 'TourHub Homepage',
+  'Tours.webp': 'Tours Page',
+  'Travel Service.webp': 'Travel Services',
 }
 
 const graphicTitles = {
-  'Alpac.PNG': 'Alpac Mascot Design',
-  'Banner.PNG': 'Admission Banner Design',
-  'Brundi Flag.PNG': 'Burundi Flag Design',
-  'ID card.PNG': 'Student ID Card Design',
+  'Alpac.webp': 'Alpac Mascot Design',
+  'Banner.webp': 'Admission Banner Design',
+  'Brundi Flag.webp': 'Burundi Flag Design',
+  'ID card.webp': 'Student ID Card Design',
 }
 
 const makeItems = (files, titles, category, prefix) =>
